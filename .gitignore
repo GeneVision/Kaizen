@@ -1,0 +1,16 @@
+# Python
+backend/venv/
+backend/__pycache__/
+
+# React Native
+mobile/node_modules/
+
+# Environment
+.env
+
+# Expo
+mobile/.expo/
+
+# Build
+dist/
+build/
