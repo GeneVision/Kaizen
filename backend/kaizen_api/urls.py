@@ -23,4 +23,5 @@ urlpatterns = [
     path("api/", include("users.urls")),
     path("api/login/",TokenObtainPairView.as_view()),
     path("api/token/refresh/",TokenRefreshView.as_view()),
+    path("api/",include("kaizen.urls")),
 ]
